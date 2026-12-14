@@ -1,0 +1,15 @@
+[package]
+name = "rust-in-practice"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+inventory = {path = './inventory'}
+payments = {path = './payments'}
+
+[[bin]]
+name = "rust-in-practice"
+path = "main.rs"
+
+[workspace]
+members = ["hello_cargo", "guessing_game", "programming_concepts", "ownership", "structs", "enums", "shop", "inventory", "payments", "advanced", "threads"]

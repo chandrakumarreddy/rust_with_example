@@ -1,0 +1,1 @@
+- 2026-12-14: Root Cargo.toml is a workspace listing each sub-crate — why: rust-analyzer only indexed the root crate; not: .vscode linkedProjects
